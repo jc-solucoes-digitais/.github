@@ -33,9 +33,11 @@ HTML • CSS • JavaScript • Google Apps Script • Google Sheets • Python 
 
 ## Adalip
 
-Adalip é a raposa da JC Soluções Digitais. Curiosa e atenta aos detalhes, acompanha os conteúdos da marca. Seu nome reúne dados e programação e presta homenagem a Ada Lovelace.
+Adalip é a agente de IA exclusiva da JC Soluções Digitais, representada por uma raposa. Curiosa e atenta aos detalhes, acompanha os conteúdos da marca. Seu nome reúne dados e programação e presta homenagem a Ada Lovelace.
 
 [Conheça a história da Adalip](https://jc-solucoes-digitais.github.io/adalip.html)
+
+**Desenvolvedora:** Jessica Costa
 
 ## Portfólio
 
