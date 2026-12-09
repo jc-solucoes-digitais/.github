@@ -15,21 +15,27 @@ A JC Soluções Digitais desenvolve soluções digitais para negócios, unindo d
 
 ## Projetos em destaque
 
-### Mundo Apto — Landing Page e Infraestrutura de Leads
+### Mundo Apto — Infraestrutura de Leads
 
-Landing page integrada a uma estrutura de captação, organização e acompanhamento de leads.
+Landing page com captura de leads integrada a planilhas via Google Apps Script, dashboards, KPIs e rastreamento de parceiros por parâmetros de URL.
 
 [Conhecer o projeto](https://mundoapto-voluntariosdapatria.netlify.app/)
 
-### Edifício Bela — Landing Page e Dados
+### PatrimonyGO — Experiência cultural interativa
 
-Projeto de landing page institucional e estruturação de base de dados dedicada.
+Projeto universitário colaborativo apresentado na WayHub. Jessica participa da equipe de Tecnologia, com atuação na integração do MVP, na galeria, na revisão dos textos, na publicação e nos testes.
 
-**Status:** Em desenvolvimento.
+[Conhecer o projeto](https://patrimony-go-oficial.github.io/) · [Equipe e créditos](https://github.com/PATRIMONY-GO-oficial/patrimony-go-oficial.github.io#cr%C3%A9ditos)
+
+### Laboratório de ETL e Power BI
+
+Projeto documentado de transformação de dados: arquivo CSV, SSIS, SQL Server e indicadores no Power BI.
+
+[Ver no GitHub](https://github.com/JessCosta137/laboratorio-etl-leads-jc)
 
 ## Tecnologias
 
-HTML • CSS • JavaScript • Google Apps Script • Google Sheets • Python • SQL • SQLite • pandas • Looker Studio • Git • GitHub
+HTML • CSS • JavaScript • Google Apps Script • Google Sheets • Python • SQL • SQLite • pandas • SSIS • SQL Server • Power BI • Git • GitHub
 
 ## Adalip
 
